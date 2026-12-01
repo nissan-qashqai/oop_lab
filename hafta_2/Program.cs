@@ -1,9 +1,5 @@
 ﻿namespace hafta_2;
 
-// Cihaz ayarlamada tür değil kimlik girilmeli
-// Cihazın listede olup olamdığı kontrol edilemli
-// Ayarlanabilir olup olmadığı kontrol edilmeli
-// Nesnelerin ayarla fonkiyonunun içerisinde girdileri alabilirim
 
 public interface IAyarlanabilir
 {

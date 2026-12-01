@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("araba_sistemi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a9e61e0d6ca6a46eeb34ef41f9413ca41acdc60")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e891ff2cb90a7204f7f24ed7ee64a8256dc5f1d")]
 [assembly: System.Reflection.AssemblyProductAttribute("araba_sistemi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("araba_sistemi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
