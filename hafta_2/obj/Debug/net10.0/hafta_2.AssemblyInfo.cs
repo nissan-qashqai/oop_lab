@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("hafta_2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e891ff2cb90a7204f7f24ed7ee64a8256dc5f1d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("hafta_2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("hafta_2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,15 @@
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/bin/Debug/net10.0/hafta_3
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/bin/Debug/net10.0/hafta_3.deps.json
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/bin/Debug/net10.0/hafta_3.runtimeconfig.json
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/bin/Debug/net10.0/hafta_3.dll
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/bin/Debug/net10.0/hafta_3.pdb
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/hafta_3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/hafta_3.AssemblyInfoInputs.cache
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/hafta_3.AssemblyInfo.cs
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/hafta_3.csproj.CoreCompileInputs.cache
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/hafta_3.sourcelink.json
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/hafta_3.dll
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/refint/hafta_3.dll
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/hafta_3.pdb
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/hafta_3.genruntimeconfig.cache
+/Users/nisakorkmaz/okul/2._sınıf/nyp/oop_lab/hafta_3/obj/Debug/net10.0/ref/hafta_3.dll
